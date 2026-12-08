@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lord Of Barba</title>
+<meta name="description" content="Barbearia Lord Of Barba no Xaxim, Curitiba. Corte, barba e platinado com hora marcada.">
+<style>
+/* Layout: one-page escura, cobre como único acento, faixas de texto em movimento no topo e no rodapé */
+:root{--bg:#121110;--fg:#EFE8DF;--accent:#C07A45;--accent-soft:#EBB083;color-scheme:dark}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg)}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#121110}
+a{color:#D8925C}a:hover{color:#EBB083}
+.mq{display:flex;width:max-content;will-change:transform;animation:mq 40s linear infinite}
+.mq-rev{animation-direction:reverse;animation-duration:30s}
+@keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+@keyframes rise{from{opacity:0;transform:translate3d(0,28px,0)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){
+.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+}
+.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width: 1000px){.svc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width: 520px){.svc-grid{grid-template-columns:minmax(0,1fr)}.svc-grid>.card{margin-top:0!important}}
+.card-img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover .card-img{transform:translate3d(-8px,-8px,0)}
+.hero{background:#121110 url("lob-hero-poster.jpg") center/cover no-repeat}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-shade{position:absolute;inset:0;background:radial-gradient(ellipse 60% 55% at 50% 55%,rgba(18,17,16,.5) 0%,rgba(18,17,16,.25) 100%),linear-gradient(180deg,rgba(18,17,16,.65) 0%,rgba(18,17,16,0) 22%,rgba(18,17,16,0) 80%,#121110 100%)}
+
+</style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lord Of Barba · Barbearia no Xaxim">
+<meta property="og:description" content="Corte, barba e platinado com hora marcada. Rua Capitão Doutor Antônio José, 810 · Xaxim, Curitiba. Agende pelo WhatsApp.">
+<meta property="og:image" content="https://jctrafegoqualificado-dev.github.io/lord-of-barba/lob-hero-poster.jpg">
+<meta property="og:url" content="https://jctrafegoqualificado-dev.github.io/lord-of-barba/">
+<meta name="theme-color" content="#121110">
+</head>
+<body>
+<div style="background: #121110; color: #EFE8DF; font-family: 'Manrope', system-ui, sans-serif; font-size: 17px; line-height: 1.6; min-height: 100vh; overflow: hidden">
+
+  <header style="position: absolute; top: 0; left: 0; right: 0; z-index: 3">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 14px">
+      <a href="#topo" style="font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 28px; letter-spacing: 6px; text-transform: uppercase; color: #EFE8DF; text-decoration: none; display: flex; align-items: center; gap: 12px">
+        <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" style="stroke: var(--accent)" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="18" r="3"></circle><path d="M8.2 16 20 4M15.8 16 4 4"></path></svg>
+      Lord Of Barba</a>
+      <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 32px; font-size: 14px; font-weight: 600">
+        <a href="#servicos" style="color: #CFC6BA; text-decoration: none; padding: 10px 0">Serviços</a>
+        <a href="#casa" style="color: #CFC6BA; text-decoration: none; padding: 10px 0">A casa</a>
+        <a href="#equipe" style="color: #CFC6BA; text-decoration: none; padding: 10px 0">Equipe</a>
+        <a href="#contato" style="color: #CFC6BA; text-decoration: none; padding: 10px 0">Horários e contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="topo" class="hero" style="position: relative; min-height: 760px; padding-top: 140px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; overflow: hidden">
+    <video id="heroVideo" class="hero-video" data-src="lob-hero.mp4" poster="lob-hero-poster.jpg" autoplay muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div aria-hidden="true" style="position: absolute; inset: 0; display: flex; align-items: center; pointer-events: none">
+      <div class="mq" style="font-family: 'Oswald', sans-serif; font-weight: 600; font-size: clamp(140px, 20vw, 300px); line-height: 1; text-transform: uppercase; letter-spacing: 8px; color: var(--accent); opacity: 0.22; white-space: nowrap">
+        <span style="padding-right: 80px">Barbearia · Lord Of Barba ·</span><span style="padding-right: 80px">Barbearia · Lord Of Barba ·</span>
+      </div>
+    </div>
+    <div style="position: relative; z-index: 1; max-width: 860px; padding: 96px 24px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 24px">
+      <p class="rise" style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: #EBB083">Xaxim · Curitiba · desde 2019</p>
+      <h1 class="rise d1" style="margin: 0; font-family: 'Oswald', sans-serif; font-weight: 500; font-size: clamp(40px, 6vw, 84px); line-height: 1.05; letter-spacing: clamp(3px, 0.8vw, 10px); text-transform: uppercase; color: #FFFFFF; text-shadow: 0 2px 24px rgba(0,0,0,.6)">Seu estilo, é o nosso compromisso</h1>
+      <p class="rise d2" style="margin: 0; max-width: 560px; font-size: 18px; color: #E2DAD0; text-shadow: 0 1px 12px rgba(0,0,0,.8)">Barbearia de bairro com padrão de casa grande. Hora marcada cumprida, o mesmo cuidado em toda cadeira e atendimento igual para todos.</p>
+      <div class="rise d3" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
+        <a href="https://wa.me/5541997310873?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Lord%20Of%20Barba." style="background: var(--accent); color: #121110; text-decoration: none; padding: 16px 30px; font-weight: 700; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>
+          Agendar horário
+        </a>
+        <a href="#servicos" style="border: 1px solid #6B5A4C; color: #EFE8DF; text-decoration: none; padding: 16px 30px; font-weight: 700; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; display: inline-flex; align-items: center; min-height: 52px; box-sizing: border-box">Serviços</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; align-items: center; gap: 56px">
+    <div class="rv" style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px">
+      <span aria-hidden="true" style="display: flex; align-items: center; gap: 0"><span style="width: 7px; height: 7px; background: var(--accent); transform: rotate(45deg)"></span><span style="width: 96px; height: 1px; background: var(--accent)"></span><span style="width: 7px; height: 7px; background: var(--accent); transform: rotate(45deg)"></span></span>
+      <h2 style="margin: 0; font-family: 'Oswald', sans-serif; font-weight: 500; font-size: clamp(34px, 4.5vw, 56px); letter-spacing: 6px; text-transform: uppercase">Nossos serviços</h2>
+    </div>
+    <div class="svc-grid" style="width: 100%; display: grid; gap: 48px 32px; align-items: start">
+      <a href="https://wa.me/5541997310873?text=Ol%C3%A1!%20Quero%20agendar%20um%20corte%20na%20Lord%20Of%20Barba." class="card rv" style="text-decoration: none; color: #EFE8DF; display: flex; flex-direction: column; align-items: center; gap: 20px">
+        <div style="position: relative; width: 100%; padding: 14px 0 0 14px; box-sizing: border-box">
+          <div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 60%; height: 70%; border: 1px solid var(--accent)"></div>
+          <img src="servico-1.webp" alt="Cliente sorrindo com corte degradê feito na Lord Of Barba" loading="lazy" decoding="async" width="720" height="720" class="card-img" style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 35%">
+        </div>
+        <span style="font-family: 'Oswald', sans-serif; font-size: 20px; letter-spacing: 5px; text-transform: uppercase">Corte</span>
+        <span style="font-size: 15px; color: #EBB083; margin-top: -12px">R$ 45,00</span>
+      </a>
+      <a href="https://wa.me/5541997310873?text=Ol%C3%A1!%20Quero%20agendar%20cabelo%20e%20barba%20na%20Lord%20Of%20Barba." class="card rv" style="text-decoration: none; color: #EFE8DF; display: flex; flex-direction: column; align-items: center; gap: 20px; margin-top: 48px">
+        <div style="position: relative; width: 100%; padding: 14px 0 0 14px; box-sizing: border-box">
+          <div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 60%; height: 70%; border: 1px solid var(--accent)"></div>
+          <img src="servico-2.webp" alt="Cliente de perfil com cabelo penteado e barba feitos na Lord Of Barba" loading="lazy" decoding="async" width="720" height="720" class="card-img" style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 35%">
+        </div>
+        <span style="font-family: 'Oswald', sans-serif; font-size: 20px; letter-spacing: 5px; text-transform: uppercase">Cabelo &amp; barba</span>
+        <span style="font-size: 15px; color: #EBB083; margin-top: -12px">R$ 90,00</span>
+      </a>
+      <a href="https://wa.me/5541997310873?text=Ol%C3%A1!%20Quero%20agendar%20uma%20barba%20na%20Lord%20Of%20Barba." class="card rv" style="text-decoration: none; color: #EFE8DF; display: flex; flex-direction: column; align-items: center; gap: 20px">
+        <div style="position: relative; width: 100%; padding: 14px 0 0 14px; box-sizing: border-box">
+          <div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 60%; height: 70%; border: 1px solid var(--accent)"></div>
+          <img src="servico-3.webp" alt="Cliente de perfil com barba cheia desenhada na Lord Of Barba" loading="lazy" decoding="async" width="720" height="720" class="card-img" style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 35%">
+        </div>
+        <span style="font-family: 'Oswald', sans-serif; font-size: 20px; letter-spacing: 5px; text-transform: uppercase">Barba</span>
+        <span style="font-size: 15px; color: #EBB083; margin-top: -12px">R$ 45,00</span>
+      </a>
+      <a href="https://wa.me/5541997310873?text=Ol%C3%A1!%20Quero%20agendar%20um%20platinado%20na%20Lord%20Of%20Barba." class="card rv" style="text-decoration: none; color: #EFE8DF; display: flex; flex-direction: column; align-items: center; gap: 20px; margin-top: 48px">
+        <div style="position: relative; width: 100%; padding: 14px 0 0 14px; box-sizing: border-box">
+          <div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 60%; height: 70%; border: 1px solid var(--accent)"></div>
+          <img src="servico-4.webp" alt="Garoto com corte degradê e topo platinado em verde neon feito na Lord Of Barba" loading="lazy" decoding="async" width="720" height="720" class="card-img" style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 45%">
+        </div>
+        <span style="font-family: 'Oswald', sans-serif; font-size: 20px; letter-spacing: 5px; text-transform: uppercase">Platinado</span>
+        <span style="font-size: 15px; color: #EBB083; margin-top: -12px">R$ 180,00</span>
+      </a>
+    </div>
+    <a href="https://wa.me/5541997310873?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Lord%20Of%20Barba." style="background: var(--accent); color: #121110; text-decoration: none; padding: 14px 28px; font-weight: 700; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Ver todos e agendar</a>
+  </section>
+
+  <section id="casa" style="background: radial-gradient(ellipse 50% 70% at 50% 0%, #35302B 0%, #1A1816 55%, #121110 100%); border-top: 1px solid #2A2522; border-bottom: 1px solid #2A2522">
+    <div style="max-width: 900px; margin: 0 auto; padding: 136px 24px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 26px">
+      <p class="rv" style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: #EBB083">A casa</p>
+      <h2 class="rv" style="margin: 0; font-family: 'Oswald', sans-serif; font-weight: 500; font-size: clamp(34px, 5vw, 64px); line-height: 1.1; letter-spacing: 5px; text-transform: uppercase">Sem acepção de pessoas</h2>
+      <p class="rv" style="margin: 0; font-size: 19px; color: #CFC6BA; max-width: 680px">Abrimos em setembro de 2019 no Xaxim. Somos uma barbearia de fé, descontraída e apaixonada pelo bairro. Do garoto que vem pelo primeiro degradê ao senhor que corta do mesmo jeito há décadas, todo mundo senta na mesma cadeira e recebe o mesmo cuidado.</p>
+      <div class="rv" style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; margin-top: 24px">
+        <div style="border: 1px solid #4A3F36; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Oswald', sans-serif; font-size: 40px; color: #EBB083">2019</span><span style="font-size: 14px; color: #B3A797">no bairro</span></div>
+        <div style="border: 1px solid #4A3F36; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Oswald', sans-serif; font-size: 40px; color: #EBB083">3</span><span style="font-size: 14px; color: #B3A797">barbeiros</span></div>
+        <div style="border: 1px solid #4A3F36; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Oswald', sans-serif; font-size: 40px; color: #EBB083">4,9</span><span style="font-size: 14px; color: #B3A797">nota no Google (173 avaliações)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipe" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; align-items: center; gap: 56px">
+    <h2 class="rv" style="margin: 0; font-family: 'Oswald', sans-serif; font-weight: 500; font-size: clamp(34px, 4.5vw, 56px); letter-spacing: 6px; text-transform: uppercase; text-align: center">Nossos barbeiros</h2>
+    <div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px">
+      <div class="rv" style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+        <div role="img" aria-label="Espaço para foto do fundador" style="width: 100%; aspect-ratio: 3 / 4; background: repeating-linear-gradient(135deg, #1E1B19 0 14px, #24201D 14px 28px); border-bottom: 2px solid var(--accent)"></div>
+        <span style="font-family: 'Oswald', sans-serif; font-size: 22px; letter-spacing: 4px; text-transform: uppercase">[Nome do dono]</span>
+        <span style="font-size: 14px; color: #B3A797; margin-top: -10px">Fundador e barbeiro</span>
+      </div>
+      <div class="rv" style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+        <div role="img" aria-label="Espaço para foto do barbeiro" style="width: 100%; aspect-ratio: 3 / 4; background: repeating-linear-gradient(135deg, #1E1B19 0 14px, #24201D 14px 28px); border-bottom: 2px solid var(--accent)"></div>
+        <span style="font-family: 'Oswald', sans-serif; font-size: 22px; letter-spacing: 4px; text-transform: uppercase">[Barbeiro 2]</span>
+        <span style="font-size: 14px; color: #B3A797; margin-top: -10px">Barbeiro</span>
+      </div>
+      <div class="rv" style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+        <div role="img" aria-label="Espaço para foto do barbeiro" style="width: 100%; aspect-ratio: 3 / 4; background: repeating-linear-gradient(135deg, #1E1B19 0 14px, #24201D 14px 28px); border-bottom: 2px solid var(--accent)"></div>
+        <span style="font-family: 'Oswald', sans-serif; font-size: 22px; letter-spacing: 4px; text-transform: uppercase">[Barbeiro 3]</span>
+        <span style="font-size: 14px; color: #B3A797; margin-top: -10px">Barbeiro</span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Depoimentos" style="background: #181614; border-top: 1px solid #2A2522">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 40px">
+    <div class="rv" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px">
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <h2 style="margin: 0; font-family: 'Oswald', sans-serif; font-weight: 500; font-size: clamp(30px, 4vw, 48px); letter-spacing: 5px; text-transform: uppercase">Quem senta na cadeira, volta</h2>
+        <p style="margin: 0; font-size: 16px; color: #CFC6BA"><span style="color: #EBB083; font-weight: 700">4,9</span> <span aria-hidden="true" style="color: #EBB083; letter-spacing: 2px">★★★★★</span> no Google · 173 avaliações</p>
+      </div>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+Lord+of+Barba+Xaxim+Curitiba" style="border: 1px solid #6B5A4C; color: #EFE8DF; text-decoration: none; padding: 14px 24px; font-weight: 700; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Ver todas no Google</a>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 32px">
+      <figure class="rv" style="margin: 0; padding: 32px; border: 1px solid #3A322B; display: flex; flex-direction: column; gap: 18px">
+        <div style="display: flex; align-items: center; gap: 14px"><span aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #3A2A1E; color: #EBB083; display: flex; align-items: center; justify-content: center; font-family: 'Oswald', sans-serif; font-size: 18px">LB</span><figcaption style="display: flex; flex-direction: column"><span style="font-family: 'Oswald', sans-serif; font-size: 17px; letter-spacing: 2px; text-transform: uppercase; color: #EFE8DF">Leonardo Bortolozzi</span><span style="font-size: 13px; color: #B3A797"><span style="color: #EBB083" aria-label="5 estrelas">★★★★★</span> · Google</span></figcaption></div>
+        <blockquote style="margin: 0; font-size: 17px; color: #E2DAD0">“Sou suspeito a falar, sou cliente há 4 anos e não troco por outra barbearia. Corte de qualidade, atendimento nem se fala, é aquele lugar que você acaba virando amigo de todos. Recomendo muito.”</blockquote>
+      </figure>
+      <figure class="rv" style="margin: 0; padding: 32px; border: 1px solid #3A322B; display: flex; flex-direction: column; gap: 18px">
+        <div style="display: flex; align-items: center; gap: 14px"><span aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #3A2A1E; color: #EBB083; display: flex; align-items: center; justify-content: center; font-family: 'Oswald', sans-serif; font-size: 18px">MM</span><figcaption style="display: flex; flex-direction: column"><span style="font-family: 'Oswald', sans-serif; font-size: 17px; letter-spacing: 2px; text-transform: uppercase; color: #EFE8DF">Marco Antonio Mazetto</span><span style="font-size: 13px; color: #B3A797"><span style="color: #EBB083" aria-label="5 estrelas">★★★★★</span> · Google</span></figcaption></div>
+        <blockquote style="margin: 0; font-size: 17px; color: #E2DAD0">“Atendimento ótimo, clima descontraído e amigável. Assinei o plano com eles e agora toda semana faço cabelo ou barba. Recomendo!”</blockquote>
+      </figure>
+      <figure class="rv" style="margin: 0; padding: 32px; border: 1px solid #3A322B; display: flex; flex-direction: column; gap: 18px">
+        <div style="display: flex; align-items: center; gap: 14px"><span aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #3A2A1E; color: #EBB083; display: flex; align-items: center; justify-content: center; font-family: 'Oswald', sans-serif; font-size: 18px">NN</span><figcaption style="display: flex; flex-direction: column"><span style="font-family: 'Oswald', sans-serif; font-size: 17px; letter-spacing: 2px; text-transform: uppercase; color: #EFE8DF">Neves Nathan</span><span style="font-size: 13px; color: #B3A797"><span style="color: #EBB083" aria-label="5 estrelas">★★★★★</span> · Google</span></figcaption></div>
+        <blockquote style="margin: 0; font-size: 17px; color: #E2DAD0">“Barbeiro Matheus fera!! Absorveu a ideia do corte e reproduziu com excelência!! Exemplo de humildade!”</blockquote>
+      </figure>
+    </div>
+    </div>
+  </section>
+
+  <section id="contato" style="background: radial-gradient(ellipse 60% 80% at 50% 0%, #2E2925 0%, #121110 70%)">
+    <div style="max-width: 1100px; margin: 0 auto; padding: 120px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px">
+      <div class="rv" style="position: relative; padding: 48px 32px; text-align: center; display: flex; flex-direction: column; gap: 22px; border: 1px solid #5A4A3D; outline: 1px solid #3A322B; outline-offset: 8px">
+        <h2 style="margin: 0; font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 28px; letter-spacing: 6px; text-transform: uppercase">Horários</h2>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #B3A797">Segunda a sexta</span><span style="font-family: 'Oswald', sans-serif; font-size: 24px; letter-spacing: 3px; color: #EBB083">09:00 – 20:00</span></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #B3A797">Sábado</span><span style="font-family: 'Oswald', sans-serif; font-size: 24px; letter-spacing: 3px; color: #EBB083">09:00 – 18:00</span></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #B3A797">Domingo</span><span style="font-family: 'Oswald', sans-serif; font-size: 24px; letter-spacing: 3px; color: #EBB083">09:00 – 14:30</span></div>
+      </div>
+      <div class="rv" style="position: relative; padding: 48px 32px; text-align: center; display: flex; flex-direction: column; gap: 22px; border: 1px solid #5A4A3D; outline: 1px solid #3A322B; outline-offset: 8px">
+        <h2 style="margin: 0; font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 28px; letter-spacing: 6px; text-transform: uppercase">Contato</h2>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #B3A797">Endereço</span><a href="https://maps.google.com/?q=Rua+Capit%C3%A3o+Doutor+Ant%C3%B4nio+Jos%C3%A9+810+Xaxim+Curitiba" style="font-family: 'Oswald', sans-serif; font-size: 20px; letter-spacing: 2px; text-transform: uppercase; color: #EBB083; text-decoration: none">R. Cap. Dr. Antônio José, 810 · Xaxim</a></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #B3A797">WhatsApp</span><a href="https://wa.me/5541997310873" style="font-family: 'Oswald', sans-serif; font-size: 24px; letter-spacing: 3px; color: #EBB083; text-decoration: none">(41) 99731-0873</a></div>
+        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #B3A797">Instagram</span><a href="https://instagram.com/lordofbarbaoficial" style="font-family: 'Oswald', sans-serif; font-size: 24px; letter-spacing: 3px; color: #EBB083; text-decoration: none">@lordofbarbaoficial</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Serviços em destaque" style="padding: 56px 0; border-top: 1px solid #2A2522">
+    <div class="mq mq-rev" aria-hidden="true" style="font-family: 'Oswald', sans-serif; font-weight: 500; font-size: clamp(56px, 8vw, 120px); line-height: 1; letter-spacing: 10px; text-transform: uppercase; white-space: nowrap; color: #EFE8DF">
+      <span style="display: flex; align-items: center; gap: 48px; padding-right: 48px">Corte<span style="width: 80px; height: 2px; background: var(--accent)"></span>Barba<span style="width: 80px; height: 2px; background: var(--accent)"></span>Platinado<span style="width: 80px; height: 2px; background: var(--accent)"></span>Navalha<span style="width: 80px; height: 2px; background: var(--accent)"></span></span>
+      <span style="display: flex; align-items: center; gap: 48px; padding-right: 48px">Corte<span style="width: 80px; height: 2px; background: var(--accent)"></span>Barba<span style="width: 80px; height: 2px; background: var(--accent)"></span>Platinado<span style="width: 80px; height: 2px; background: var(--accent)"></span>Navalha<span style="width: 80px; height: 2px; background: var(--accent)"></span></span>
+    </div>
+  </section>
+
+  <footer style="border-top: 1px solid #2A2522">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 14px; color: #B3A797">
+      <span style="display: flex; gap: 20px"><a href="https://instagram.com/lordofbarbaoficial">Instagram</a><a href="https://wa.me/5541997310873">WhatsApp</a></span>
+      <span style="font-family: 'Oswald', sans-serif; font-size: 22px; letter-spacing: 6px; text-transform: uppercase; color: #EFE8DF">Lord Of Barba</span>
+      <span>© 2026 Lord Of Barba</span>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5541997310873?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Lord%20Of%20Barba." aria-label="Agendar pelo WhatsApp" style="position: fixed; right: calc(20px + env(safe-area-inset-right, 0px)); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); z-index: 5; width: 56px; height: 56px; border-radius: 50%; background: var(--accent); color: #121110; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0,0,0,.5)">
+    <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>
+  </a>
+</div>
+<script>
+(function(){
+  var v=document.getElementById('heroVideo');
+  if(!v) return;
+
+  var phone=window.matchMedia('(max-width: 480px) and (pointer: coarse)').matches;
+  if(phone) return;
+  v.muted=true; v.defaultMuted=true;
+  function go(){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); }
+  function kick(){ go(); ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.removeEventListener(e,kick);}); }
+  ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,kick,{passive:true});});
+  fetch(v.getAttribute('data-src'))
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.blob(); })
+    .then(function(b){
+      v.src=URL.createObjectURL(b.type?b:new Blob([b],{type:'video/mp4'}));
+      v.addEventListener('canplay',go,{once:true});
+      v.load();
+    })
+    .catch(function(){ v.src=v.getAttribute('data-src'); go(); });
+})();
+</script>
+</body>
+</html>
